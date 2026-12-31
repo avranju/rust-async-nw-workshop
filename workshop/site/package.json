@@ -9,7 +9,7 @@
     "cssnano": "^10.1.1",
     "del": "^3.0.0",
     "fs-extra": "^7.0.1",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "google-closure-compiler": "^20181008.0.0",
     "gulp": "^4.0.0",
     "gulp-babel": "^7.0.0",
